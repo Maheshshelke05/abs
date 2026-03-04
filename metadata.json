@@ -1,0 +1,7 @@
+{
+  "name": "Shawarama House - Bhiwandi",
+  "description": "Premium food ordering platform for Shawarama House in Bhiwandi, featuring real-time distance validation and a sleek dark theme.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
