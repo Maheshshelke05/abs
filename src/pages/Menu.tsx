@@ -57,14 +57,13 @@ export default function Menu() {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               whileHover={{ y: -8, scale: 1.02 }}
-              onClick={() => window.location.href = `/product/${item.id}`}
-              className="glass rounded-3xl overflow-hidden flex flex-col cursor-pointer group"
+              className="glass rounded-3xl overflow-hidden flex flex-col"
             >
               <div className="relative h-48 overflow-hidden">
                 <img 
                   src={item.image_url} 
                   alt={item.name} 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  className="w-full h-full object-cover transition-transform duration-500"
                   referrerPolicy="no-referrer"
                 />
                 <div className="absolute top-4 left-4 flex gap-2">

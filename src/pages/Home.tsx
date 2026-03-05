@@ -133,7 +133,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                onClick={() => window.location.href = `/product/${item.id}`}
+                onClick={() => window.location.href = `/menu`}
                 className="glass backdrop-blur-xl rounded-2xl overflow-hidden flex gap-4 p-3 active:scale-95 transition-transform"
               >
                 <div className="w-24 h-24 flex-shrink-0 rounded-xl overflow-hidden">

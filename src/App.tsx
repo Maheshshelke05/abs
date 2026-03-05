@@ -7,7 +7,6 @@ import Menu from './pages/Menu';
 import Cart from './pages/Cart';
 import Checkout from './pages/Checkout';
 import OrderStatus from './pages/OrderStatus';
-import ProductDetail from './pages/ProductDetail';
 import WhatsAppButton from './components/WhatsAppButton';
 
 export default function App() {
@@ -20,7 +19,6 @@ export default function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/menu" element={<Menu />} />
-              <Route path="/product/:id" element={<ProductDetail />} />
               <Route path="/cart" element={<Cart />} />
               <Route path="/checkout" element={<Checkout />} />
               <Route path="/order-status/:id" element={<OrderStatus />} />

@@ -6,9 +6,9 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export const RESTAURANT_LOCATION = {
-  lat: 19.23805,
-  lng: 73.04146
+  lat: 19.2379137,
+  lng: 73.041489
 };
 
 export const DELIVERY_RADIUS_KM = 5;
-export const MIN_ORDER_AMOUNT = 200;
+export const MIN_ORDER_AMOUNT = 250;
